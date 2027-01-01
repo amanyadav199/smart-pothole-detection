@@ -51,3 +51,6 @@ Real-time AI system that detects potholes in road images and videos, marks them 
 - **GitHub:** [github.com/amanyadav199](https://github.com/amanyadav199)
 - **LinkedIn:** [linkedin.com/in/aman-yadav](https://www.linkedin.com/in/aman-yadav)
 - **Email:** [yyadavaman19@gmail.com](mailto:yyadavaman19@gmail.com)
+
+## Screenshots
+![Pothole](image.png)
